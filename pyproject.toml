@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anime_recommender"
+version = "0.1.0"
+description = "An AI-based anime recommendation system"
+authors = [{name = "Nikita"}]
+requires-python = ">=3.9"
+dynamic = ["dependencies"]
+
+[tool.setuptools]
+# This is the key: tell it exactly where the package is
+packages = ["src", "app", "common", "config", "pipeline", "utils"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}

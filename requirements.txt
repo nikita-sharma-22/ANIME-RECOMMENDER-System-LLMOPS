@@ -1,0 +1,23 @@
+# LangChain Suite
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+
+
+# Vector Database
+chromadb
+
+# UI
+streamlit
+
+# Utilities & AI
+pandas
+python-dotenv
+sentence-transformers
+
+# Dependency Fixes (Pins versions to resolve Google-ADK conflicts)
+opentelemetry-api==1.37.0
+opentelemetry-sdk==1.37.0
+opentelemetry-proto==1.37.0
+opentelemetry-exporter-otlp-proto-common==1.37.0
